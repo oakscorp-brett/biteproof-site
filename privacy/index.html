@@ -14,7 +14,7 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color
 <header><nav><a href="../">Support</a><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></nav></header>
 <h1>BiteProof Privacy Policy</h1>
 <p>Effective: November 27, 2026</p>
-<p>BiteProof is an iPhone app that estimates the protein, calories, carbs and fat in your meals. It is published by Brett Allen Johnson ("we", "us"). The short version: <b>your food log stays on your iPhone. If you allow Photo AI, the meal photo you choose is sent to our server and to Google's Gemini service only to identify the food, and we don't keep it.</b></p>
+<p>BiteProof is an iPhone app that estimates the protein, calories, carbs and fat in your meals. It is published by Brett Allen Johnson ("we", "us"). The short version: <b>your food log stays on your iPhone. If you allow Photo AI, the meal photo you choose is sent to our server and to Google's Gemini service to identify the food. We don't keep it, but under Gemini's free tier Google may use it to improve its products.</b></p>
 <h2>What stays on your device</h2>
 <ul>
 <li>Your <b>food log</b>, daily <b>protein and calorie targets</b>, optional <b>body weight</b>, <b>goal</b> and <b>streak</b>.</li>
@@ -22,11 +22,11 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color
 </ul>
 <p>We have no user accounts and no copy of your log on any server.</p>
 <h2>What leaves your device, and why</h2>
-<table><tr><th>Data</th><th>When</th><th>Why</th><th>Where it goes</th><th>How long it's kept</th></tr><tr><td>Meal photo</td><td>Only when you take or choose a photo to analyze and Photo AI is on</td><td>Identify the foods and estimate portion sizes</td><td>Our server (hosted on Cloudflare) and the Google Gemini API</td><td>We don't store photos. They are processed in memory and discarded once the answer is returned. Google may keep API content for a limited time to detect abuse, under its API terms.</td></tr><tr><td>Food names and search text</td><td>When you search for a food, or after a photo is analyzed</td><td>Look up nutrition values</td><td>Our server and USDA FoodData Central</td><td>A short-lived cache of the search text and result, with no identifiers</td></tr><tr><td>IP address</td><td>Any request to our server</td><td>Daily usage limits and abuse prevention</td><td>Our server</td><td>Daily counters only, kept in memory</td></tr><tr><td>App configuration request</td><td>When the app starts</td><td>Find the address of our server</td><td>GitHub Pages (oakscorp-brett.github.io)</td><td>No personal data is sent. GitHub may log the request as any web host does.</td></tr><tr><td>Purchase status</td><td>If you subscribe</td><td>Unlock BiteProof Pro</td><td>Apple</td><td>Under Apple's policies. We never see your payment details, name or Apple Account.</td></tr></table>
+<table><tr><th>Data</th><th>When</th><th>Why</th><th>Where it goes</th><th>How long it's kept</th></tr><tr><td>Meal photo</td><td>Only when you take or choose a photo to analyze and Photo AI is on</td><td>Identify the foods and estimate portion sizes</td><td>Our server (hosted on Cloudflare) and the Google Gemini API</td><td>We don't store photos. They are processed in memory and discarded once the answer is returned. Under the Gemini API free tier we use, Google may keep and use photos and prompts to improve its products (see below).</td></tr><tr><td>Food names and search text</td><td>When you search for a food, or after a photo is analyzed</td><td>Look up nutrition values</td><td>Our server and USDA FoodData Central</td><td>A short-lived cache of the search text and result, with no identifiers</td></tr><tr><td>IP address</td><td>Any request to our server</td><td>Daily usage limits and abuse prevention</td><td>Our server</td><td>Daily counters only, kept in memory</td></tr><tr><td>App configuration request</td><td>When the app starts</td><td>Find the address of our server</td><td>GitHub Pages (oakscorp-brett.github.io)</td><td>No personal data is sent. GitHub may log the request as any web host does.</td></tr><tr><td>Purchase status</td><td>If you subscribe</td><td>Unlock BiteProof Pro</td><td>Apple</td><td>Under Apple's policies. We never see your payment details, name or Apple Account.</td></tr></table>
 <p>We do not collect your name, email address, contacts, precise location, or health records. BiteProof does not read or write Apple Health data.</p>
 <h2>Service providers</h2>
 <ul>
-<li><b>Google Gemini API</b> identifies the foods in photos you choose to analyze. During testing, our Google project uses Gemini's free tier, under which Google may use the photos and prompts it receives to improve its products. Before BiteProof's public App Store release we will switch to Google's paid service, under which Google states it does not use this content to improve its products, and we'll update this policy.</li>
+<li><b>Google Gemini API</b> identifies the foods in photos you choose to analyze. BiteProof currently uses Google's Gemini API free tier, under which Google may use the photos and prompts it receives to improve its products. We don't send your name, email, account or any identifier with a photo, so we don't link photos to your identity. We may move to Google's paid service later; if we do, we'll update this policy.</li>
 <li><b>USDA FoodData Central</b> is the public nutrition database the numbers come from. No personal data is sent to it.</li>
 <li><b>Cloudflare</b> hosts our small server.</li>
 <li><b>Apple</b> handles subscriptions through the App Store.</li>
@@ -35,7 +35,7 @@ footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color
 <ul>
 <li>We don't sell or share personal information.</li>
 <li>We don't use advertising, ad tracking, or third-party analytics.</li>
-<li>We don't use your photos to train AI models ourselves. (See the Google Gemini note above for what Google may do during testing.)</li>
+<li>We don't use your photos to train AI models ourselves. (See the Google Gemini note above for what Google may do with photos under the free tier.)</li>
 </ul>
 <h2>Your choices</h2>
 <ul>
